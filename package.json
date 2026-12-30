@@ -1,0 +1,29 @@
+{
+  "name": "decade-of-turmoil-archive",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "《十年风云——文化大革命历史研究档案馆》纯前端离线历史研究PWA",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "verify:history": "node scripts/verify-history.mjs",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "test:acceptance": "node --test tests/acceptance/smoke.test.mjs",
+    "check": "npm run typecheck && npm run verify:history && npm run build && npm run test:acceptance"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
